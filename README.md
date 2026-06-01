@@ -1,17 +1,21 @@
 # Fancy Pants
 
-Two Codex skills for coding agents with manners.
+Codex skills for agents with manners, taste, and better pants.
 
-Vibe coding is fast. It also makes agents touch code before they understand it, and it makes people dispatch agents with briefs like "fix this." Fancy Pants adds two small habits before the chaos starts:
+Fancy Pants is a growing collection of skills for people who want their AI coding agents to act less like interns with espresso and more like connoisseurs in velvet pants.
+
+Vibe coding is fast. It also makes agents touch code before they understand it, and it makes people dispatch agents with briefs like "fix this." Fancy Pants gives those agents better habits before the chaos starts.
+
+The opening pair:
 
 - `zoom-out`: map the repo before editing it.
 - `agent-dispatch-brief`: write a scoped brief before sending work to another agent.
 
-That is the whole package.
+More pants may arrive.
 
 ## Install
 
-Clone the repo and copy the two skill folders into your Codex skills directory:
+Clone the repo and copy the skill folders you want into your Codex skills directory:
 
 ```bash
 git clone https://github.com/naveenspark/fancy-pants.git
